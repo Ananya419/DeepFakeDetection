@@ -114,4 +114,4 @@ model.evaluate(features_test, labels_test)
 
 
 # Assume `model` is your trained TensorFlow model
-model.save(r'C:\Users\rauna\OneDrive\Desktop\Projects\DeepFakeDetector\new_saved_model')  # Save in SavedModel format
+model.save('new_saved_model')  # Save in SavedModel format

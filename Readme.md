@@ -1,7 +1,7 @@
 # 🔍 DeepFake Detective: AI-Powered Image Authenticity Detector
 
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)](https://www.tensorflow.org/)
-[![Accuracy](https://img.shields.io/badge/Accuracy-99.996%25-brightgreen.svg)](https://github.com/Ananya419/DeepFakeDetection)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-2.0+-green.svg)](https://flask.palletsprojects.com/)
 
 ## 📋 Table of Contents
@@ -31,12 +31,12 @@
 ```
 
 ## 🎯 Overview
-DeepFake Detective is a web-based application that utilizes deep learning to detect fake images with an exceptional accuracy of 99.996%. Built with Flask and TensorFlow, it provides a user-friendly interface for real-time image authenticity verification.
+DeepFake Detective is a web-based application that utilizes deep learning to classify images as REAL or FAKE. The CNN was trained on a dataset of 100,000 real and AI-generated images. Built with Flask and TensorFlow, it provides a user-friendly interface for real-time image authenticity verification.
 
 ## ✨ Features
 - **Real-time Analysis**: Instant image processing and results
 - **User-friendly Interface**: Clean and intuitive web design
-- **High Accuracy**: 99.996% accurate detection rate
+- **CNN Classifier**: Convolutional neural network trained on 100,000 real and AI-generated images
 - **Responsive Design**: Works seamlessly across devices
 - **Detailed Reports**: Comprehensive analysis results
 
